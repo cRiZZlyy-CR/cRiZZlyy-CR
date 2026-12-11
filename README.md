@@ -57,22 +57,6 @@ I work end to end: from the servers and infrastructure up to the interface someo
 ![Vitest](https://img.shields.io/badge/vitest-%236E9F18.svg?style=for-the-badge&logo=vitest&logoColor=white)
 ![FiveM](https://img.shields.io/badge/fivem-%23F40552.svg?style=for-the-badge&logo=fivem&logoColor=white)
 
-<details>
-  <summary>Details</summary>
-  <ul>
-    <li>TypeScript nearly everywhere: web apps, Node.js backends, Discord bots and game server code</li>
-    <li>Vue and Nuxt for almost every frontend, with Tailwind CSS, Nuxt UI and Pinia; React where a project calls for it</li>
-    <li>PostgreSQL with Drizzle ORM as the default data layer, Redis for caching and queues</li>
-    <li>Better Auth for authentication, Zod for validation, Stripe for payments</li>
-    <li>Discord bots with discord.js</li>
-    <li>Game servers, mostly FiveM: Lua, TypeScript and C#</li>
-    <li>Go and Python for smaller services and tooling</li>
-    <li>DevOps: Docker Compose for every deployment, Caddy as reverse proxy, GitHub Actions, Cloudflare, Kubernetes and Helm for FiveM fleets</li>
-    <li>Monitoring with Grafana, Prometheus and Loki</li>
-    <li>Monorepos with pnpm and Turborepo, Biome for linting and formatting, Vitest for tests</li>
-  </ul>
-</details>
-
 ## Elsewhere
 
 [Website](https://di-solutions.de/) ·
