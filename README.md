@@ -40,6 +40,7 @@ I work end to end: from the servers and infrastructure up to the interface someo
 ![Zod](https://img.shields.io/badge/zod-%233E67B1.svg?style=for-the-badge&logo=zod&logoColor=white)
 ![discord.js](https://img.shields.io/badge/discord.js-%235865F2.svg?style=for-the-badge&logo=discorddotjs&logoColor=white)
 ![Stripe](https://img.shields.io/badge/stripe-%23635BFF.svg?style=for-the-badge&logo=stripe&logoColor=white)
+![Shopify](https://img.shields.io/badge/shopify-%2396BF48.svg?style=for-the-badge&logo=shopify&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Drizzle ORM](https://img.shields.io/badge/drizzle%20orm-%23000000.svg?style=for-the-badge&logo=drizzle&logoColor=%23C5F74F)
 ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
